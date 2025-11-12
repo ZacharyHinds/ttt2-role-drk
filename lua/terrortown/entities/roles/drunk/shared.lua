@@ -1,6 +1,6 @@
 CreateConVar("ttt2_drk_delay_max", "30", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 CreateConVar("ttt2_drk_delay_min", "15", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
-CreateConVar("ttt2_drk_add_credits", "true", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_drk_add_credits", "1", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 
 if SERVER then
   AddCSLuaFile()
