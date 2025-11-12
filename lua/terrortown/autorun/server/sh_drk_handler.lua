@@ -26,6 +26,9 @@ local function SoberPly(drk, tgt)
         if drk:GetSubRole() ~= ROLE_DRUNK then return end
 
         drk:SetRole(new_role, new_team)
+        if GetConVar("ttt2_drk_add_credits"):GetBool() then
+            drk:AddCredits(drk:GetSubRoleData():GetStartingCredits())
+        end
         SendFullStateUpdate()
         net.Start("ttt2_drk_sober")
         net.Broadcast()

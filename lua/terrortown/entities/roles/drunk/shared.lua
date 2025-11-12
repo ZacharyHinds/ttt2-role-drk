@@ -1,5 +1,6 @@
 CreateConVar("ttt2_drk_delay_max", "30", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 CreateConVar("ttt2_drk_delay_min", "15", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_drk_add_credits", "1", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 
 if SERVER then
   AddCSLuaFile()
@@ -62,5 +63,10 @@ if CLIENT then
       decimal = 0
     })
 
+    form:MakeCheckBox({
+      serverConvar = "ttt2_drk_add_credits",
+      label = "label_ttt2_drk_add_credits",       
+    })
+    
   end
 end

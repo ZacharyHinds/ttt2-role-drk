@@ -5,6 +5,7 @@ CreateConVar("ttt2_drk_delay_max", "30", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 CreateConVar("ttt2_drk_delay_min", "15", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 CreateConVar("ttt2_drk_base_chance", "15", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 CreateConVar("ttt2_drk_max_chance", "100", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
+CreateConVar("ttt2_drk_add_credits", "true", {FCVAR_ARCHIVE, FCVAR_NOTIFY})
 
 
 hook.Add("TTTUlxDynamicRCVars", "ttt2_ulx_drk_dynamic_convars", function(tbl)
@@ -42,5 +43,14 @@ hook.Add("TTTUlxDynamicRCVars", "ttt2_ulx_drk_dynamic_convars", function(tbl)
     max = 100,
     desc = "ttt2_drk_max_chance (def. 100)"
   })
+
+  table.insert(tbl[ROLE_DRUNK], {
+    cvar = "ttt2_drk_add_credits",
+    slider = true,
+    min = 1,
+    max = 100,
+    desc = "ttt2_drk_add_credits (def. true)"
+  })
+
 
 end)
